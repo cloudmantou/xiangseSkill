@@ -21,11 +21,6 @@
 
 - B站视频：
   [别再手写书源了！用 ChatGPT Codex 全自动转换香色闺阁书源（成功率90%）](https://www.bilibili.com/video/BV14JPrzxEd2/?share_source=copy_web&vd_source=13e2e41429e96311a744cc03ef2e7861)
-- 公众号：好用的软件站
-
-公众号二维码：
-
-![公众号二维码](assets/wechat-official-account-qr.jpg)
 
 ## 目录说明
 

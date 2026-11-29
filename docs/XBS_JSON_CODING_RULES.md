@@ -23,8 +23,6 @@
 
 交付备注规范（团队约定）：
 
-- 公众号信息统一写在交付备注区（`delivery_notes`），不写入 `sourceName`。
-- 固定文案：`公众号:好用的软件站`
 - `delivery_notes` 属于交付说明元数据，可写在发布说明、PR 描述或检测报告中（不是 source JSON 必填字段）。
 
 `weight` 规则（新版本）：

@@ -288,7 +288,6 @@ def cmd_run(args: argparse.Namespace) -> int:
             return _fail_run(pipeline_report, summary, "Mac import failed")
 
     summary["status"] = "pass"
-    summary["delivery_notes"] = "公众号:好用的软件站"
     _write_summary(pipeline_report, summary)
     print(f"PIPELINE_STATUS: {summary['status']}")
     print(f"XBS: {xbs_path}")
