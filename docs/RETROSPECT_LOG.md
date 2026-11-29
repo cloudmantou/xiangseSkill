@@ -259,3 +259,22 @@
   - 更新 skill 与文档中的“外部搜索/目录分页防重复”规则。
 - 待办：
   - 在 web-validator 增加“目录分页重复页检测”（同一章节序号段重复返回）告警。
+
+
+## 2026-11-29 / 写源技能规则参考
+- 日期：2026-11-29
+- 站点：写源技能规则参考
+- 问题现象：独立评审新文件 `skills/xbs-booksource-workflow/references/xbs-2561-rule-semantics.md`（提交 661bf7b），核对语义正确性、覆盖完整性、与 contract 冲突、SKILL.md 改动影响
+- 根因：新参考文件作为"规则语义权威参考"，需验证其与基准文档（XBS_JSON_CODING_RULES.md、STANDARREADER_2561_KERNEL_SPEC.md、xbs-2561-contract.md、RETROSPECT_LOG.md 等）的一致性
+- 修复策略：逐节对照 14 个必需节（divisionRule、双轨 JSONPath、占位符、哨兵、GBK、responseFormatType、nativeTool、bookWorld、搜索降级、XPath、runtime、分页守卫、编辑器、ES5），核对语义与基准文档、检查覆盖完整性、排查与 contract 冲突、评估 SKILL.md 改动影响
+- 最终规则沉淀：
+  - 语义正确性：14 节全部与基准文档一致，无语义错误（`||`/`|` 切分、0 基/1 基 JSONPath、占位符、`#` 哨兵、GBK 编码、nativeTool 23 方法、bookWorld 结构与可见性、XPath 双斜杠、runtime 对象、章节分页守卫、weight 字符串、ES5 写法均已验证）
+  - 覆盖完整性：14 节清单全部有实质内容，无空洞章节；实战案例（deqixs、66shuba、sudugu 等）已沉淀在 RETROSPECT_LOG 和编码规范，分工合理
+  - 与 contract 无冲突：所有关键约束（responseFormatType、weight、enable、bookWorld、requestFilters、XPath、哨兵、nativeTool、bookWorld.requestInfo 禁用 config.httpHeaders）完全一致
+  - SKILL.md 改动最小：仅新增一条"必读语义参考"，标注 **before writing any rules**，未破坏原有验证流程
+  - **评审通过**：可作为"写规则前必读"的语义参考文档交付
+- 影响范围：
+  - 新增 `skills/xbs-booksource-workflow/references/xbs-2561-rule-semantics.md`（规则语义权威参考）
+  - `skills/xbs-booksource-workflow/SKILL.md`（新增强制阅读项）
+  - 评审详细报告：`docs/REVIEW_xbs-2561-rule-semantics_2026-11-29.md`
+- 待办：无（评审通过，无需修正）
