@@ -9,6 +9,7 @@ Build only text sources for Xiangse/StandarReader 2.56.1. Keep every validation 
 
 ## Load the references
 
+- Read [references/xbs-2561-rule-semantics.md](references/xbs-2561-rule-semantics.md) **before writing any rules**. This is the authoritative semantics reference covering divisionRule splitting, dual-track JSONPath, placeholders, pagination guards, encoding fields, nativeTool methods, bookWorld requirements, XPath preferences, runtime objects, chapter pagination guards, editor compatibility constraints, and ES5 compatibility requirements. Understanding rule evaluation semantics is mandatory.
 - Read [references/xbs-2561-contract.md](references/xbs-2561-contract.md) before creating or changing JSON rules.
 - Read [references/verification-and-delivery.md](references/verification-and-delivery.md) before running validation, packaging XBS, importing into an app, or reporting success.
 
